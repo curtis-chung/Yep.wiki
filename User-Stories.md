@@ -42,16 +42,27 @@
 ### Homepage + Navbar
 * As a user, on the homepage, I want to be able to see a broad overview of businesses and recent activities that I will be interested in. 
   * I want the information to appear in a clearly organized manner with the recent activities in the center.
+  * I want inspiration from the pictures of the businesses 
 * As a user, on the navbar, I want to be able to search for specific businesses and filter by options.
+  * I want to be able to filter all of the businesses by type and narrow my search.
+* As a business owner, I want to be able to add my business to the website.
+  * I want to be able to fill out a form and specify what type of business it is.
 
 
-### Business/ Review Detail
-* As a user, I want to be able to view the business's images and reviews from other users.  
-  * While on the page, I want to be able to leave my own review and ratings
+### Business Detail
+* As a user, I want to be able to find the business's contact information and hours of operation.  
   * While on the page I want to be able to see the business information for the next time I visit.
+    * I want the information to appear in a clearly organized manner at the top of the page before I scroll.
+* As a user, I want to be able to browse the business's pictures.
+* As a business owner, I want to be able to update my business's information and images.
+
+
+### Review Detail
+* As a user, I want to be able to leave a review for a business.
+ * I want to be able to leave ratings, descriptions, and images for my review.
+* As a user, I want to be able to browse all of the reviews for a business.
 
 
 ### User dashboard
 * As a user, I want to be able to view all of my reviews and check-ins.
   * I want to be able to update my existing reviews.
-
