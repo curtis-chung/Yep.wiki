@@ -4,3 +4,7 @@
 ## Business page
 ![image](https://user-images.githubusercontent.com/107964050/203387645-22ff635e-08d6-49f2-9a11-d312dbd2cbdd.png)
 
+## User dashboard
+![image](https://user-images.githubusercontent.com/107964050/203393091-7036177b-eec0-4507-bc17-ed86fa1f67ec.png)
+
+
