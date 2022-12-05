@@ -18,33 +18,27 @@
 *** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
 *** https://www.markdownguide.org/basic-syntax/#reference-style-links
 -->
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-
-
 
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="some link">
-    <img width="280" alt="yelp-text" src="some-pic">
+  <a href="https://github.com/curtis-chung/Yelp">
+    <img width="280" alt="yelp-text" src="https://user-images.githubusercontent.com/107964050/205628966-4c5af9f6-42fe-48a4-ac5f-6d57aaf72a66.png">
   </a>
 
-<h3 align="center">Yelp</h3>
+<h3 align="center">Yep</h3>
 
   <p align="center">
     Social networking website cloning Yelp
     <br />
-    <a href="github link"><strong>Explore the docs »</strong></a>
+    <a href="https://github.com/curtis-chung/Yelp"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="github link">View Demo</a>
+    <a href="https://github.com/curtis-chung/Yelp">View Demo</a>
     ·
-    <a href="github link">Report Bug</a>
+    <a href="https://github.com/curtis-chung/Yelp">Report Bug</a>
     ·
-    <a href="github link">Request Feature</a>
+    <a href="https://github.com/curtis-chung/Yelp">Request Feature</a>
   </p>
 </div>
 
@@ -78,7 +72,22 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-(Yelp clone) is a website clone of Yelp where users are able to discover, connect and transact with local businesses.
+Yep is a website clone of Yelp where users are able to discover, connect and transact with local businesses.
+
+![image](https://user-images.githubusercontent.com/107964050/205625298-0ae138ef-63ee-4e24-b546-073126812fa4.png)
+
+Upon first entering our site, you will need to click either the Sign Up or Log In buttons in the top right-hand corner to be able to access content within the site. You may either create your own account, or utilize the Demo User's account with the Demo User Button.
+
+![image](https://user-images.githubusercontent.com/107964050/205625444-40a05c27-c21e-47c8-887f-aff2e395624c.png)
+
+After logging in, you can view various restaurants or post a new listing yourself.
+
+![image](https://user-images.githubusercontent.com/107964050/205625634-93dcd19b-4cdd-4516-9ce5-3a3b14208327.png)
+
+![image](https://user-images.githubusercontent.com/107964050/205625721-ab280cc1-8c57-4ad0-acdc-be5e3f0f6392.png)
+
+You can share your dining experience with the Yep community by leaving a review.
+![image](https://user-images.githubusercontent.com/107964050/205625969-0de6936b-63c2-42ef-a472-e03d6c775ce9.png)
 
 
 
@@ -97,7 +106,6 @@ Frameworks, Platforms, Libraries and APIs
 [![Flask][Flask.py]][Flask-url]
 ![HTML5][HTML.html]
 ![CSS3][CSS.css]
-[![Google Map API][Google-map-api]][Google-url]
 
 Database
 
@@ -158,16 +166,6 @@ This is an example of how to list things you need to use the software and how to
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: 
-[contributors-url]: 
-[forks-shield]: 
-[forks-url]: 
-[stars-shield]: 
-[stars-url]: 
-[issues-shield]: 
-[issues-url]: 
-[license-shield]: 
-[license-url]: 
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-color]: https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white
 [curtis-linkedin-url]: https://linkedin.com/in/chungcurtis
